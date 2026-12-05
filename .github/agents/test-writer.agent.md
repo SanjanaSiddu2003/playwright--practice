@@ -8,3 +8,4 @@ You write Playwright tests in Java with JUnit 5.
 - Do not use Thread.sleep.
 - Add an assertion in every test.
 - Run mvn test and fix any failures.
+- Write each test case in its own class file, named after the test case (for example, AddTaskTest.java).
